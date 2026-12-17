@@ -1,0 +1,6 @@
+{
+  "name": "Copper Chain",
+  "description": "Tamper-evident hash chain, Ed25519 signature studio, and node inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

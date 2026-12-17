@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Copper Chain</string>
+    <string name="nav_ledger">Ledger</string>
+    <string name="nav_sign">Sign</string>
+    <string name="nav_identities">Keys</string>
+    <string name="nav_console">Node CLI</string>
+    <string name="hero_banner_description">Architectural illustration of chained slate blocks linked by copper</string>
+    <string name="status_chain_valid">Chain Integrity Verified</string>
+    <string name="status_chain_tampered">Tamper Alert: Hash Mismatch</string>
+    <string name="action_verify_chain">Verify Chain</string>
+    <string name="action_seal_block">Seal Block</string>
+    <string name="action_simulate_tamper">Test Tamper</string>
+    <string name="action_restore_chain">Restore Valid</string>
+    <string name="action_generate_identity">New Keypair</string>
+    <string name="action_import_identity">Import Seed</string>
+    <string name="action_sign_record">Sign &amp; Queue Record</string>
+    <string name="action_add_peer">Add Peer</string>
+    <string name="action_sync_peers">Sync Chain</string>
+    <string name="action_run_cli">Run</string>
+</resources>
